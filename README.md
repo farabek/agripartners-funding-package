@@ -6,6 +6,9 @@ Official public documentation repository for the **AgriPartners Development Roun
 
 | I want to... | Go to... |
 | --- | --- |
+| Read the current posture and fiat-first correction | [Status update, 2026-12-21](guides/STATUS_UPDATE_2026-12-21.md) |
+| Start a grant or funder review | [Grant Review Packet](guides/GRANT_REVIEW_PACKET.md) |
+| Start an investor review | [Investor Review Guide](guides/INVESTOR_REVIEW_GUIDE.md) |
 | Review the official funding package | [Release navigation](#release-navigation) |
 | See who may fund each component and what is confirmed | Funding sources and status: [English](guides/FUNDING_SOURCES_AND_STATUS.md) · [Русский](guides/FUNDING_SOURCES_AND_STATUS_RU.md) |
 | Understand how the USD 40,000 Development Round is allocated | Budget explained: [English](guides/BUDGET_EXPLAINED.md) · [Русский](guides/BUDGET_EXPLAINED_RU.md) |
@@ -25,6 +28,12 @@ Internal CRM, outreach pipelines, and operating records are maintained separatel
 - Document publication status: preserved exactly in the approved release controls
 - Frozen release: [`releases/v1.0-R1/`](releases/v1.0-R1/)
 - Immutable archive SHA-256: `82C4962579F41B05869E7F812115F19A33C486740CCE37175CEDBBDCF64D1011`
+
+The status update and reviewer guides are current navigation aids outside the frozen v1.0 R1
+payload. They do not change the approved round scope, budget, milestones, or acceptance terms.
+The current product posture is fiat-first Alpha v1.2; legacy NEAR Testnet code is historical and
+production-disabled. The frozen release's controlling text remains authoritative for round scope,
+budget, milestones, controls, and legal boundaries.
 
 ## Release Navigation
 
