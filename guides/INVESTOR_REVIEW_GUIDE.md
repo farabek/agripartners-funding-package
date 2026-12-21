@@ -25,7 +25,7 @@ and are not guaranteed performance or live offers.
 | What to review | Where to look |
 | --- | --- |
 | Try the live Alpha | <https://agripartners.vercel.app/> |
-| Verify the deployed build | <https://agripartners.vercel.app/build-info.json> — on 2026-12-21: release `Alpha v1.2`, commit `9ff8fe4`, built `2026-12-21T17:24:03.778Z` |
+| Verify the deployed build | <https://agripartners.vercel.app/build-info.json> — on 2026-12-21: release `Alpha v1.2`, commit `4d2ba49`, built `2026-12-21T17:46:17.983Z` |
 | Verify backend availability | <https://agripartners-zlp2.onrender.com/health> |
 | Read the latest status correction | [Status update, 2026-12-21](STATUS_UPDATE_2026-12-21.md) |
 | Read the development-round scope and budget | [Funding Package](https://github.com/farabek/agripartners-funding-package) and [budget explained](BUDGET_EXPLAINED.md) |

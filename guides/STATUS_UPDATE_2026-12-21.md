@@ -14,7 +14,7 @@ a change to the approved round scope, or a replacement for the frozen Funding Pa
 | Product posture | Fiat-first Alpha demonstration |
 | Live investments | None accepted; not a production investment, custody, payout, or settlement service |
 | Legacy NEAR Testnet code | Historical technical demonstration only; production write flows disabled |
-| Public build verified on 2026-12-21 | Release `Alpha v1.2`, commit `9ff8fe4`, built `2026-12-21T17:24:03.778Z` |
+| Public build verified on 2026-12-21 | Release `Alpha v1.2`, commit `4d2ba49`, built `2026-12-21T17:46:17.983Z` |
 | Funding status | No funder, investor, grant, accelerator, or strategic partner publicly confirmed for any component |
 | Development Round ask | USD 40,000; see the frozen R1 scope and budget |
 | Pilot asks | USD 50,000 Feedlot/Fidlot and USD 50,000 Hissar Sheep, each separate and not committed |

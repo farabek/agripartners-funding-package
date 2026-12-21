@@ -38,11 +38,12 @@ reviewers through the controlled-access process in the
 
 - Live product: <https://agripartners.vercel.app/>
 - Build metadata: <https://agripartners.vercel.app/build-info.json> — `Alpha v1.2`, commit
-  `9ff8fe4`, built `2026-12-21T17:24:03.778Z`
+  `4d2ba49`, built `2026-12-21T17:46:17.983Z`
 - Backend health: <https://agripartners-zlp2.onrender.com/health>
-- Recorded checks on this revision: 261 automated frontend/runtime tests passed, production
-  deployment smoke passed, and the local ecosystem audit passed 44 checks. Ask under controlled
-  access for the detailed logs and how to reproduce the checks.
+- Recorded checks on application code (last changed in `9ff8fe4`; later commits are docs-only):
+  261 automated frontend/runtime tests passed, production deployment smoke passed, and the local
+  ecosystem audit passed 44 checks. Ask under controlled access for the detailed logs and how to
+  reproduce the checks.
 
 ## What the USD 40,000 Development Round would deliver
 
