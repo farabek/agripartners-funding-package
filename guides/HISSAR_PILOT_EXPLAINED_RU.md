@@ -88,9 +88,11 @@ Development Round на USD 40 000, ни в Corporate Setup для AgriPartners O
 
 - [Hissar на опубликованном Alpha-сайте](https://agripartners.vercel.app/#/investor/pilots/hissar)
 - [Сравнить оба пилота в Opportunity Catalog](https://agripartners.vercel.app/#/marketplace)
-- [Product Master Investment Model](https://github.com/farabek/agripartners/blob/main/docs/business/investment-models/HISSAR_SHEEP_MASTER_INVESTMENT_MODEL.md)
-- [Финансовая PDF-модель для инвестора на русском](https://github.com/farabek/agripartners/blob/main/docs/60-40/pdf/ru/Agri-Investor-VariantB-v2.1-6040-RU.pdf)
-- [Финансовая PDF-модель для оператора на русском](https://github.com/farabek/agripartners/blob/main/docs/60-40/pdf/ru/Agri-Operator-VariantB-v2.1-6040-RU.pdf)
+
+Product Master Investment Model и финансовые PDF-модели для инвестора и
+оператора ведутся в приватном рабочем пространстве
+`farabek/agripartners-platform` и предоставляются по запросу владельца
+репозитория.
 
 Этот документ объясняет текущую модель. Он не разрешает сбор или перевод денег, покупку животных,
 строительство либо начало сельскохозяйственных операций.

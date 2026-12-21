@@ -88,9 +88,10 @@ at the start, is not insurance, and cannot eliminate or guarantee compensation f
 
 - [Open the Hissar project on the live Alpha](https://agripartners.vercel.app/#/investor/pilots/hissar)
 - [Compare both pilots in the Opportunity Catalog](https://agripartners.vercel.app/#/marketplace)
-- [Product Master Investment Model](https://github.com/farabek/agripartners/blob/main/docs/business/investment-models/HISSAR_SHEEP_MASTER_INVESTMENT_MODEL.md)
-- [English investor financial-model PDF](https://github.com/farabek/agripartners/blob/main/docs/60-40/pdf/en/Agri-Investor-VariantB-v2.1-6040-EN.pdf)
-- [English operator financial-model PDF](https://github.com/farabek/agripartners/blob/main/docs/60-40/pdf/en/Agri-Operator-VariantB-v2.1-6040-EN.pdf)
+
+The Product Master Investment Model and the investor/operator financial-model
+PDFs are maintained in the private `farabek/agripartners-platform` workspace and
+are available on request from the repository owner.
 
 This guide explains the current model. It does not authorize fundraising, capital deployment,
 livestock acquisition, construction, or agricultural operations.

@@ -13,7 +13,7 @@ Official public documentation repository for the **AgriPartners Development Roun
 | Understand the USD 50,000 Feedlot Pilot | Feedlot explained: [English](guides/FEEDLOT_PILOT_EXPLAINED.md) · [Русский](guides/FEEDLOT_PILOT_EXPLAINED_RU.md) |
 | Understand the USD 50,000 Hissar Sheep Pilot | Hissar explained: [English](guides/HISSAR_PILOT_EXPLAINED.md) · [Русский](guides/HISSAR_PILOT_EXPLAINED_RU.md) |
 | Use or evaluate the product | [Live AgriPartners Alpha](https://agripartners.vercel.app/#home) |
-| Review product code and technical documentation | [`farabek/agripartners`](https://github.com/farabek/agripartners) |
+| Review product implementation | Active product source and technical documentation are maintained in the private `farabek/agripartners-platform` workspace (access required) |
 | Understand the four-repository structure | [AgriPartners Ecosystem — Start Here](https://github.com/farabek/agripartners-ecosystem/blob/main/START_HERE.md) |
 | Report a security issue | [Security notice](repository/SECURITY.md) |
 
@@ -54,15 +54,16 @@ the immutable v1.0 R1 release payload. The frozen release remains authoritative.
 
 ## Related Product Repository
 
-The AgriPartners platform source code is maintained separately:
-
-https://github.com/farabek/agripartners
+The AgriPartners platform source code and technical documentation are maintained
+in the private `farabek/agripartners-platform` repository. Access is limited to
+the owner and authorised collaborators.
 
 This repository contains the official Development Round Funding Package and related publication
 assets.
 
-Product implementation, backend, frontend, smart contracts, tests, and technical documentation
-are maintained in the product repository.
+The former public `farabek/agripartners` repository is retired. References to it
+inside the frozen v1.0 R1 payload and older publications describe the
+publication date; they are not current access instructions.
 
 ## Security
 
