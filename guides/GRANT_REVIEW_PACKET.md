@@ -40,7 +40,7 @@ reviewers through the controlled-access process in the
 - Build metadata: <https://agripartners.vercel.app/build-info.json> — `Alpha v1.2`, commit
   `c48ad1d`, built `2026-12-22T02:48:07.877Z`
 - Backend health: <https://agripartners-zlp2.onrender.com/health>
-- Recorded checks on the current application code: 644 backend tests passed (27 skipped), 9 landing
+- Recorded checks on the current application code: 644 backend tests passed (27 skipped), 10 landing
   end-to-end checks passed, production deployment smoke passed, and the local ecosystem audit
   passed 53 checks. Ask under controlled access for the detailed logs and how to reproduce the
   checks.
