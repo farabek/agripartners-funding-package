@@ -1,6 +1,6 @@
 # Investor Review Guide
 
-**Status date:** 2026-12-21
+**Status date:** 2026-12-22
 
 This guide is a public starting point for a prospective investor or strategic partner. It explains
 what can be checked now, what is available only under a controlled review, and which claims are
@@ -25,7 +25,7 @@ and are not guaranteed performance or live offers.
 | What to review | Where to look |
 | --- | --- |
 | Try the live Alpha | <https://agripartners.vercel.app/> |
-| Verify the deployed build | <https://agripartners.vercel.app/build-info.json> — on 2026-12-21: release `Alpha v1.2`, commit `c48ad1d`, built `2026-12-22T02:48:07.877Z` |
+| Verify the deployed build | <https://agripartners.vercel.app/build-info.json> — on 2026-12-22: release `Alpha v1.2`, commit `c48ad1d`, built `2026-12-22T02:48:07.877Z` |
 | Verify backend availability | <https://agripartners-zlp2.onrender.com/health> |
 | Read the latest status correction | [Status update, 2026-12-21](STATUS_UPDATE_2026-12-21.md) |
 | Read the development-round scope and budget | [Funding Package](https://github.com/farabek/agripartners-funding-package) and [budget explained](BUDGET_EXPLAINED.md) |

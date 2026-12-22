@@ -1,6 +1,6 @@
 # Grant Review Packet
 
-**Status date:** 2026-12-21 · **Public orientation aid; the frozen v1.0 R1 release controls round scope, budget, milestones, and acceptance.**
+**Status date:** 2026-12-22 · **Public orientation aid; the frozen v1.0 R1 release controls round scope, budget, milestones, and acceptance.**
 
 This is a short reviewer packet for a grant or ecosystem-funding reviewer. It points to the
 authoritative documents instead of creating a second budget. For the latest product posture and
@@ -34,7 +34,7 @@ The active product source and detailed technical documentation are private and a
 reviewers through the controlled-access process in the
 [Ecosystem Review Guide](https://github.com/farabek/agripartners-ecosystem/blob/main/REVIEWERS.md).
 
-**Public receipts for the review dated 2026-12-21:**
+**Public receipts for the review dated 2026-12-22:**
 
 - Live product: <https://agripartners.vercel.app/>
 - Build metadata: <https://agripartners.vercel.app/build-info.json> — `Alpha v1.2`, commit
